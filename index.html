@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fiche d’exercices – Fractions (1h)</title>
+
+  <!-- MathJax pour afficher les fractions en écriture verticale -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        packages: { '[+]': ['ams'] }
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <style>
+    :root{
+      --ink:#111827;
+      --muted:#6b7280;
+      --line:#e5e7eb;
+      --card:#ffffff;
+      --bg:#f8fafc;
+      --accent:#2563eb;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.45;
+    }
+    header{
+      position:sticky;
+      top:0;
+      z-index:5;
+      background:rgba(248,250,252,.85);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar{
+      max-width: 980px;
+      margin:0 auto;
+      padding:14px 16px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .title{
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+    }
+    h1{font-size:18px; margin:0; letter-spacing:.2px}
+    .subtitle{font-size:12px; color:var(--muted)}
+    .actions{display:flex; gap:8px; align-items:center}
+    button{
+      border:1px solid var(--line);
+      background:var(--card);
+      border-radius:10px;
+      padding:9px 12px;
+      cursor:pointer;
+      font-weight:600;
+      color:var(--ink);
+    }
+    button.primary{
+      background:var(--accent);
+      color:white;
+      border-color:transparent;
+    }
+    button:hover{filter:brightness(.98)}
+
+    main{
+      max-width: 980px;
+      margin: 18px auto 56px;
+      padding: 0 16px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px;
+      box-shadow: 0 1px 2px rgba(0,0,0,.04);
+    }
+    .meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      color:var(--muted);
+      font-size:13px;
+      margin-top:6px;
+    }
+    .pill{
+      border:1px solid var(--line);
+      background:#fff;
+      padding:6px 10px;
+      border-radius:999px;
+    }
+
+    h2{
+      font-size:16px;
+      margin:0 0 10px;
+      display:flex;
+      align-items:baseline;
+      justify-content:space-between;
+      gap:10px;
+    }
+    .time{color:var(--muted); font-size:13px; font-weight:600}
+    .desc{color:var(--muted); font-size:13px; margin:0 0 10px}
+
+    ol{margin:0; padding-left:20px}
+    li{margin:8px 0}
+
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+    }
+    @media (min-width: 860px){
+      .grid2{grid-template-columns: 1fr 1fr;}
+    }
+
+    .line{height:1px; background:var(--line); margin:12px 0}
+
+    /* Impression */
+    @media print{
+      header{position:static; backdrop-filter:none}
+      .actions{display:none}
+      body{background:white}
+      main{margin:0; max-width:none}
+      .card{box-shadow:none; border:1px solid #ddd; page-break-inside: avoid}
+      a{color:inherit; text-decoration:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="title">
+        <h1>Fiche d’exercices – Fractions (1 heure)</h1>
+        <div class="subtitle">Fractions équivalentes • Simplification • Comparaison • Fraction d’un nombre • Pourcentages</div>
+      </div>
+      <div class="actions">
+        <button class="primary" onclick="window.print()">Imprimer / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <strong>Niveau :</strong> 6e – Cycle 3 / début Cycle 4
+      <div class="meta" aria-label="Informations">
+        <span class="pill">⏱️ Durée totale : 1 h</span>
+        <span class="pill">🧠 Progressif (application → problèmes)</span>
+        <span class="pill">✍️ Réponses sur cahier</span>
+      </div>
+    </section>
+
+    <div class="grid2">
+      <section class="card">
+        <h2>Exercice 1 – Fractions équivalentes <span class="time">10 min</span></h2>
+        <p class="desc">Complète les égalités.</p>
+        <ol>
+          <li>\(\dfrac{2}{3} = \dfrac{\dots}{9}\)</li>
+          <li>\(\dfrac{5}{4} = \dfrac{20}{\dots}\)</li>
+          <li>\(\dfrac{7}{10} = \dfrac{\dots}{100}\)</li>
+          <li>\(\dfrac{12}{18} = \dfrac{\dots}{3}\)</li>
+          <li>Trouve <strong>deux fractions équivalentes</strong> à \(\dfrac{4}{5}\).</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Exercice 2 – Simplifier des fractions <span class="time">10 min</span></h2>
+        <p class="desc">Simplifie au maximum et précise le diviseur utilisé.</p>
+        <ol>
+          <li>\(\dfrac{6}{12}\)</li>
+          <li>\(\dfrac{15}{20}\)</li>
+          <li>\(\dfrac{21}{28}\)</li>
+          <li>\(\dfrac{27}{45}\)</li>
+          <li>\(\dfrac{18}{24}\)</li>
+        </ol>
+      </section>
+    </div>
+
+    <div class="grid2">
+      <section class="card">
+        <h2>Exercice 3 – Comparer des fractions <span class="time">10 min</span></h2>
+        <p class="desc">Complète avec \(&lt;\), \(&gt;\) ou \(=\).</p>
+        <ol>
+          <li>\(\dfrac{3}{7} \; \dots \; \dfrac{5}{7}\)</li>
+          <li>\(\dfrac{4}{9} \; \dots \; \dfrac{4}{11}\)</li>
+          <li>\(\dfrac{6}{5} \; \dots \; 1\)</li>
+          <li>\(\dfrac{7}{8} \; \dots \; \dfrac{14}{16}\)</li>
+          <li>\(\dfrac{9}{10} \; \dots \; 1\)</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Exercice 4 – Fraction d’un nombre <span class="time">15 min</span></h2>
+        <p class="desc">Calcule une fraction d’un nombre.</p>
+        <ol>
+          <li>
+            Calculer :
+            <ol>
+              <li>\(\dfrac{2}{5}\) de 20</li>
+              <li>\(\dfrac{3}{4}\) de 24</li>
+              <li>\(\dfrac{5}{6}\) de 30</li>
+            </ol>
+          </li>
+          <li>
+            Léa a <strong>48 €</strong>. Elle dépense \(\dfrac{3}{8}\) de son argent.
+            <ol>
+              <li>Combien dépense-t-elle ?</li>
+              <li>Combien lui reste-t-il ?</li>
+            </ol>
+          </li>
+        </ol>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Exercice 5 – Pourcentages <span class="time">15 min</span></h2>
+      <p class="desc">Rappel : un pourcentage est une fraction de dénominateur 100.</p>
+      <ol>
+        <li>
+          Complète :
+          <ol>
+            <li>25 % = \(\dfrac{\dots}{100}\)</li>
+            <li>50 % = \(\dfrac{\dots}{100}\)</li>
+            <li>75 % = \(\dfrac{\dots}{100}\)</li>
+          </ol>
+        </li>
+        <li>
+          Calculer :
+          <ol>
+            <li>20 % de 50</li>
+            <li>10 % de 120</li>
+            <li>25 % de 80</li>
+          </ol>
+        </li>
+        <li>Dans un sac de <strong>200 g</strong> de bonbons, <strong>30 %</strong> sont rouges. Quelle est la masse de bonbons rouges ?</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Exercice 6 – Défi ⭐ <span class="time">(si avance)</span></h2>
+      <p class="desc">Classe dans l’ordre croissant.</p>
+      \[\dfrac{1}{2} \;;\; \dfrac{3}{4} \;;\; \dfrac{2}{3} \;;\; \dfrac{5}{6}\]
+    </section>
+  </main>
+</body>
+</html>
